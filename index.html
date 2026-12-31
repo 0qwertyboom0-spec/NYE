@@ -1,358 +1,381 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>2027 NYE AI DROP — $2,400+ in Dev/AI Perks for $0</title>
-<meta name="description" content="Real OSS grants, official trials & zero-card API tiers. Unlock $2,400+ in AI & dev perks for free.">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap');
-body{background:#09090b;font-family:'Inter',system-ui,sans-serif}
-.mono{font-family:'JetBrains Mono',monospace}
-.card-locked .card-actions{filter:blur(4px);pointer-events:none;user-select:none}
-.card-locked .lock-overlay{display:flex}
-.lock-overlay{display:none}
-@keyframes unlockPulse{0%{box-shadow:0 0 0 0 rgba(16,185,129,.6)}70%{box-shadow:0 0 0 18px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}
-.unlock-anim{animation:unlockPulse .8s ease-out 2}
-@keyframes fadeInUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-.fade-in-up{animation:fadeInUp .5s ease-out forwards}
-.glow-green{text-shadow:0 0 20px rgba(16,185,129,.4)}
-</style>
-<script>
-tailwind.config={theme:{extend:{colors:{bg:'#09090b',surface:'#111113',border:'#1e1e22',muted:'#71717a',accent:'#10b981'}}}}
-</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2027 NYE AI DROP — $2,400+ in Dev/AI Perks for $0</title>
+  <meta name="description" content="Real OSS grants, official trials & zero-card API tiers. Unlock $2,400+ in AI & dev perks for free.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700;800;900&display=swap');
+    body{background:#09090b;font-family:'Inter',system-ui,sans-serif}
+    .mono{font-family:'JetBrains Mono',monospace}
+    .card-locked .card-actions{filter:blur(4px);pointer-events:none;user-select:none}
+    .card-locked .lock-overlay{display:flex}
+    .lock-overlay{display:none}
+    @keyframes unlockPulse{0%{box-shadow:0 0 0 0 rgba(16,185,129,.6)}70%{box-shadow:0 0 0 18px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}
+    .unlock-anim{animation:unlockPulse .8s ease-out 2}
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+    .fade-in-up{animation:fadeInUp .5s ease-out forwards}
+    .glow-green{text-shadow:0 0 20px rgba(16,185,129,.4)}
+  </style>
+  <script>
+    tailwind.config={theme:{extend:{colors:{bg:'#09090b',surface:'#111113',border:'#1e1e22',muted:'#71717a',accent:'#10b981'}}}}
+  </script>
 </head>
 <body class="text-zinc-100 min-h-screen">
 
 <!-- ============ CONFIG ============ -->
 <script>
-const REQUIRED_HANDLE = "Nepp0x";
-const REQUIRED_STATUS_ID = "0000000000000000000"; // Replace with real post ID after publishing
+  const REQUIRED_HANDLE = "Nepp0x";
+  const REQUIRED_STATUS_ID = "0000000000000000000"; // Replace with real post ID after publishing
 </script>
 
 <!-- Hero -->
 <header class="relative overflow-hidden">
-<div class="max-w-3xl mx-auto px-5 pt-10 pb-12 relative z-10">
+  <div class="max-w-3xl mx-auto px-5 pt-6 pb-10 relative z-10">
 
-<!-- Video Card -->
-<div class="relative overflow-hidden rounded-2xl border border-white/10 bg-zinc-950 mb-10">
-<video src="./video_1.mp4" autoplay loop muted playsinline preload="metadata" class="h-[420px] w-full object-cover opacity-70"></video>
-<div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#09090b]"></div>
-</div>
+    <!-- Video Card -->
+    <div class="relative mx-auto max-w-sm overflow-hidden rounded-2xl border border-white/10 bg-zinc-950 mb-6">
+      <video src="./video_1.mp4" autoplay loop muted playsinline preload="metadata" class="h-[340px] w-full object-cover object-bottom opacity-85"></video>
+      <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[#09090b]"></div>
+    </div>
 
-<div class="text-center mt-10 mb-8">
-<span class="inline-block mono text-[11px] tracking-[.2em] uppercase text-emerald-400 border border-emerald-400/30 rounded-full px-4 py-1.5 mb-6">2027 NYE Drop &bull; Limited Window</span>
-<h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-[1.08] mb-4">
-$2,400+ in AI&nbsp;&amp;&nbsp;Dev Perks.<br>
-<span class="text-emerald-400 glow-green">$0.</span>
-</h1>
-<p class="text-zinc-400 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">Real OSS grants, official trials &amp; zero-card API tiers. Complete 2&nbsp;quick steps to unlock direct access.</p>
-</div>
+    <div class="text-center mt-4 mb-6">
+      <span class="inline-block mono text-[11px] tracking-[.2em] uppercase text-emerald-400 border border-emerald-400/30 rounded-full px-4 py-1.5 mb-4">2027 NYE Drop &bull; Limited Window</span>
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-[1.08] mb-3">
+        $2,400+ in AI&nbsp;&amp;&nbsp;Dev Perks.<br>
+        <span class="text-emerald-400 glow-green">$0.</span>
+      </h1>
+      <p class="text-zinc-400 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">Real OSS grants, official trials &amp; zero-card API tiers. Complete 2&nbsp;quick steps to unlock direct access.</p>
+    </div>
 
-<!-- 2-Step Stepper Gate -->
-<div id="gate" class="max-w-xl mx-auto text-left">
-<div class="bg-surface border border-border rounded-xl overflow-hidden">
+    <!-- 2-Step Stepper Gate -->
+    <div id="gate" class="max-w-xl mx-auto text-left">
+      <div class="bg-surface border border-border rounded-xl overflow-hidden">
 
-<!-- Step 1: Paste Link -->
-<div id="step1" class="p-5 border-b border-border">
-<div class="flex items-start gap-3">
-<div id="step1-icon" class="shrink-0 mt-0.5 w-7 h-7 rounded-full border-2 border-zinc-600 flex items-center justify-center text-xs mono text-zinc-500">1</div>
-<div class="flex-1 min-w-0">
-<h3 class="font-semibold text-sm mb-1">Paste the post link</h3>
-<p class="text-xs text-muted mb-3">Tap <span class="text-zinc-300">Share</span> → <span class="text-zinc-300">Copy link</span> on the NYE drop post.</p>
-<div id="step1-action">
-<div class="flex gap-2 mb-1.5">
-<input id="link-input" type="text" placeholder="Paste x.com/Nepp0x/status/..." class="flex-1 bg-black/40 border border-border rounded-lg px-3.5 py-2.5 text-sm mono text-zinc-200 placeholder:text-muted focus:outline-none focus:border-emerald-500/60 transition" autocomplete="off" spellcheck="false">
-<button onclick="tryValidateLink()" class="bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm rounded-lg px-4 py-2.5 transition shrink-0">Verify</button>
-</div>
-<p id="gate-error" class="text-xs text-red-400 hidden"></p>
-</div>
-<div id="step1-done" class="hidden">
-<span class="inline-flex items-center gap-1.5 text-emerald-400 text-sm font-medium"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg> Link verified</span>
-</div>
-</div>
-</div>
-</div>
+        <!-- Step 1: Paste Link -->
+        <div id="step1" class="p-5 border-b border-border">
+          <div class="flex items-start gap-3">
+            <div id="step1-icon" class="shrink-0 mt-0.5 w-7 h-7 rounded-full border-2 border-zinc-600 flex items-center justify-center text-xs mono text-zinc-500">1</div>
+            <div class="flex-1 min-w-0">
+              <h3 class="font-semibold text-sm mb-1">Paste the post link</h3>
+              <p class="text-xs text-muted mb-3">Tap <span class="text-zinc-300">Share</span> → <span class="text-zinc-300">Copy link</span> on the NYE drop post.</p>
+              <div id="step1-action">
+                <div class="flex gap-2 mb-1.5">
+                  <input id="link-input" type="text" placeholder="Paste x.com/Nepp0x/status/..." class="flex-1 bg-black/40 border border-border rounded-lg px-3.5 py-2.5 text-sm mono text-zinc-200 placeholder:text-muted focus:outline-none focus:border-emerald-500/60 transition" autocomplete="off" spellcheck="false">
+                  <button onclick="tryValidateLink()" class="bg-emerald-500 hover:bg-emerald-400 text-black font-semibold text-sm rounded-lg px-4 py-2.5 transition shrink-0">Verify</button>
+                </div>
+                <p id="gate-error" class="text-xs text-red-400 hidden"></p>
+              </div>
+              <div id="step1-done" class="hidden">
+                <span class="inline-flex items-center gap-1.5 text-emerald-400 text-sm font-medium">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg> Link verified
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
 
-<!-- Step 2: Follow -->
-<div id="step2" class="p-5 opacity-40 pointer-events-none transition-opacity">
-<div class="flex items-start gap-3">
-<div id="step2-icon" class="shrink-0 mt-0.5 w-7 h-7 rounded-full border-2 border-zinc-600 flex items-center justify-center text-xs mono text-zinc-500">2</div>
-<div class="flex-1 min-w-0">
-<h3 class="font-semibold text-sm mb-1">Follow <span class="text-emerald-400">@Nepp0x</span> on X</h3>
-<p class="text-xs text-muted mb-3">Opens in a new tab. Come back here after following.</p>
-<div id="step2-action">
-<a href="https://x.com/intent/follow?screen_name=Nepp0x" target="_blank" rel="noopener" onclick="startFollowCooldown()" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">
-<svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-Follow @Nepp0x
-</a>
-</div>
-<div id="step2-timer" class="hidden">
-<span class="inline-flex items-center gap-2 text-sm text-zinc-400 mono"><svg class="w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg> Verifying follow… <span id="countdown">10</span>s</span>
-</div>
-<div id="step2-done" class="hidden">
-<span class="inline-flex items-center gap-1.5 text-emerald-400 text-sm font-medium"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg> Unlocked — all links are live</span>
-</div>
-</div>
-</div>
-</div>
+        <!-- Step 2: Follow -->
+        <div id="step2" class="p-5 opacity-40 pointer-events-none transition-opacity">
+          <div class="flex items-start gap-3">
+            <div id="step2-icon" class="shrink-0 mt-0.5 w-7 h-7 rounded-full border-2 border-zinc-600 flex items-center justify-center text-xs mono text-zinc-500">2</div>
+            <div class="flex-1 min-w-0">
+              <h3 class="font-semibold text-sm mb-1">Follow <span class="text-emerald-400">@Nepp0x</span> on X</h3>
+              <p class="text-xs text-muted mb-3">Opens in a new tab. Come back here after following.</p>
+              <div id="step2-action">
+                <a href="https://x.com/intent/follow?screen_name=Nepp0x" target="_blank" rel="noopener" onclick="startFollowCooldown()" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/15 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>Follow @Nepp0x
+                </a>
+              </div>
+              <div id="step2-timer" class="hidden">
+                <span class="inline-flex items-center gap-2 text-sm text-zinc-400 mono">
+                  <svg class="w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/></svg> Verifying follow… <span id="countdown">10</span>s
+                </span>
+              </div>
+              <div id="step2-done" class="hidden">
+                <span class="inline-flex items-center gap-1.5 text-emerald-400 text-sm font-medium">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg> Unlocked — all links are live
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
 
-</div><!-- stepper card -->
-</div>
-</div>
+      </div><!-- stepper card -->
+    </div>
+  </div>
 </header>
 
 <main class="max-w-3xl mx-auto px-5 pb-20 space-y-14">
 
-<!-- Section 1 -->
-<section>
-<h2 class="text-xs mono uppercase tracking-[.18em] text-muted mb-5">Eligible Grants <span class="text-emerald-400">($2,400+ Value)</span></h2>
-<div class="space-y-4" id="cards-grants">
+  <!-- Section 1 -->
+  <section>
+    <h2 class="text-xs mono uppercase tracking-[.18em] text-muted mb-5">Eligible Grants <span class="text-emerald-400">($2,400+ Value)</span></h2>
+    <div class="space-y-4" id="cards-grants">
 
-<!-- Card 1 -->
-<div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
-<div class="flex flex-wrap items-start justify-between gap-3 mb-3">
-<div>
-<h3 class="font-bold text-lg">Claude Ultra <span class="text-zinc-500 font-normal text-sm">(6 Months Free)</span></h3>
-<span class="inline-block mt-1 text-[11px] mono uppercase tracking-wider bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded px-2 py-0.5">Open-Source Maintainers</span>
-</div>
-<div class="text-right shrink-0">
-<span class="text-zinc-500 line-through text-sm">$200/mo</span>
-<div class="text-emerald-400 font-black text-xl glow-green">$0</div>
-<span class="text-muted text-xs">$1,200 value</span>
-</div>
-</div>
-<p class="text-sm text-zinc-400 mb-4">Via Claude for Open Source. Includes 6 months of Claude Ultra / Max access for qualifying GitHub repos.</p>
-<div class="relative">
-<div class="card-actions"><a href="https://claude.com/contact-sales/claude-for-oss" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">Apply Now <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a></div>
-<div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted mono">🔒 Paste the post link above</span></div>
-</div>
-</div>
+      <!-- Card 1 -->
+      <div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
+        <div class="flex flex-wrap items-start justify-between gap-3 mb-3">
+          <div>
+            <h3 class="font-bold text-lg">Claude Ultra <span class="text-zinc-500 font-normal text-sm">(6 Months Free)</span></h3>
+            <span class="inline-block mt-1 text-[11px] mono uppercase tracking-wider bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded px-2 py-0.5">Open-Source Maintainers</span>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="text-zinc-500 line-through text-sm">$200/mo</span>
+            <div class="text-emerald-400 font-black text-xl glow-green">$0</div>
+            <span class="text-muted text-xs">$1,200 value</span>
+          </div>
+        </div>
+        <p class="text-sm text-zinc-400 mb-4">Via Claude for Open Source. Includes 6 months of Claude Ultra / Max access for qualifying GitHub repos.</p>
+        <div class="relative">
+          <div class="card-actions">
+            <a href="https://claude.com/contact-sales/claude-for-oss" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">Apply Now <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a>
+          </div>
+          <div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted mono">🔒 Paste the post link above</span></div>
+        </div>
+      </div>
 
-<!-- Card 2 -->
-<div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
-<div class="flex flex-wrap items-start justify-between gap-3 mb-3">
-<div>
-<h3 class="font-bold text-lg">ChatGPT Pro + Codex <span class="text-zinc-500 font-normal text-sm">(6 Months Free)</span></h3>
-<span class="inline-block mt-1 text-[11px] mono uppercase tracking-wider bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded px-2 py-0.5">Open-Source Maintainers</span>
-</div>
-<div class="text-right shrink-0">
-<span class="text-zinc-500 line-through text-sm">$200/mo</span>
-<div class="text-emerald-400 font-black text-xl glow-green">$0</div>
-<span class="text-muted text-xs">$1,200 value</span>
-</div>
-</div>
-<p class="text-sm text-zinc-400 mb-4">Via Codex for Open Source. 6 months of ChatGPT Pro, Codex, and API credits for active OSS projects.</p>
-<div class="relative">
-<div class="card-actions"><a href="https://openai.com/form/codex-for-oss/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">Apply Now <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a></div>
-<div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted mono">🔒 Paste the post link above</span></div>
-</div>
-</div>
-</div>
-</section>
+      <!-- Card 2 -->
+      <div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
+        <div class="flex flex-wrap items-start justify-between gap-3 mb-3">
+          <div>
+            <h3 class="font-bold text-lg">ChatGPT Pro + Codex <span class="text-zinc-500 font-normal text-sm">(6 Months Free)</span></h3>
+            <span class="inline-block mt-1 text-[11px] mono uppercase tracking-wider bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded px-2 py-0.5">Open-Source Maintainers</span>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="text-zinc-500 line-through text-sm">$200/mo</span>
+            <div class="text-emerald-400 font-black text-xl glow-green">$0</div>
+            <span class="text-muted text-xs">$1,200 value</span>
+          </div>
+        </div>
+        <p class="text-sm text-zinc-400 mb-4">Via Codex for Open Source. 6 months of ChatGPT Pro, Codex, and API credits for active OSS projects.</p>
+        <div class="relative">
+          <div class="card-actions">
+            <a href="https://openai.com/form/codex-for-oss/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">Apply Now <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a>
+          </div>
+          <div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted mono">🔒 Paste the post link above</span></div>
+        </div>
+      </div>
 
-<!-- Section 2 -->
-<section>
-<h2 class="text-xs mono uppercase tracking-[.18em] text-muted mb-5">Grok Bot &amp; Local Fallback</h2>
-<div class="space-y-4" id="cards-grok">
+    </div>
+  </section>
 
-<!-- Card 3 -->
-<div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
-<div class="flex flex-wrap items-start justify-between gap-3 mb-3">
-<div>
-<h3 class="font-bold text-lg">Grok Bot Trial / X Premium+</h3>
-<span class="inline-block mt-1 text-[11px] mono uppercase tracking-wider bg-zinc-800 text-zinc-400 border border-border rounded px-2 py-0.5">Check Account Eligibility</span>
-</div>
-<div class="text-right shrink-0">
-<span class="text-zinc-500 text-sm">Trial / Grant</span>
-<div class="text-emerald-400 font-black text-xl glow-green">$0</div>
-</div>
-</div>
-<p class="text-sm text-zinc-400 mb-4">Check for the 7-day "Start trial" button or link an existing X Premium+ / SuperGrok subscription.</p>
-<div class="relative">
-<div class="card-actions flex flex-wrap gap-2">
-<a href="https://grok.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">grok.com <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a>
-<a href="https://x.com/i/premium_sign_up" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">X Premium+ <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a>
-</div>
-<div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted mono">🔒 Paste the post link above</span></div>
-</div>
-</div>
+  <!-- Section 2 -->
+  <section>
+    <h2 class="text-xs mono uppercase tracking-[.18em] text-muted mb-5">Grok Bot &amp; Local Fallback</h2>
+    <div class="space-y-4" id="cards-grok">
 
-<!-- Card 4 -->
-<div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
-<div class="flex flex-wrap items-start justify-between gap-3 mb-3">
-<div>
-<h3 class="font-bold text-lg">Unlimited Local Coding <span class="mono text-emerald-400 text-sm">codex --oss</span></h3>
-<span class="inline-block mt-1 text-[11px] mono uppercase tracking-wider bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded px-2 py-0.5">No Card Required</span>
-</div>
-<div class="text-right shrink-0">
-<span class="text-zinc-500 text-sm">No Limits</span>
-<div class="text-emerald-400 font-black text-xl glow-green">$0</div>
-</div>
-</div>
-<p class="text-sm text-zinc-400 mb-3">Run Codex CLI locally with Ollama or LM Studio using the <code class="mono text-emerald-400">--oss</code> flag.</p>
-<div class="bg-black/60 border border-border rounded-lg px-4 py-3 mb-4 flex items-center justify-between gap-3">
-<code class="mono text-sm text-emerald-300">codex --oss</code>
-<button onclick="copySnippet(this)" class="text-xs text-muted hover:text-zinc-200 mono transition shrink-0">Copy</button>
-</div>
-<div class="relative">
-<div class="card-actions"><a href="https://github.com/openai/codex" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">View on GitHub <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a></div>
-<div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted mono">🔒 Paste the post link above</span></div>
-</div>
-</div>
-</div>
-</section>
+      <!-- Card 3 -->
+      <div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
+        <div class="flex flex-wrap items-start justify-between gap-3 mb-3">
+          <div>
+            <h3 class="font-bold text-lg">Grok Bot Trial / X Premium+</h3>
+            <span class="inline-block mt-1 text-[11px] mono uppercase tracking-wider bg-zinc-800 text-zinc-400 border border-border rounded px-2 py-0.5">Check Account Eligibility</span>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="text-zinc-500 text-sm">Trial / Grant</span>
+            <div class="text-emerald-400 font-black text-xl glow-green">$0</div>
+          </div>
+        </div>
+        <p class="text-sm text-zinc-400 mb-4">Check for the 7-day "Start trial" button or link an existing X Premium+ / SuperGrok subscription.</p>
+        <div class="relative">
+          <div class="card-actions flex flex-wrap gap-2">
+            <a href="https://grok.com" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">grok.com <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a>
+            <a href="https://x.com/i/premium_sign_up" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">X Premium+ <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a>
+          </div>
+          <div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted mono">🔒 Paste the post link above</span></div>
+        </div>
+      </div>
 
-<!-- Section 3 -->
-<section>
-<h2 class="text-xs mono uppercase tracking-[.18em] text-muted mb-5">Free API Tiers <span class="text-zinc-500">(No Card Required)</span></h2>
-<div class="space-y-4" id="cards-api">
+      <!-- Card 4 -->
+      <div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
+        <div class="flex flex-wrap items-start justify-between gap-3 mb-3">
+          <div>
+            <h3 class="font-bold text-lg">Unlimited Local Coding <span class="mono text-emerald-400 text-sm">codex --oss</span></h3>
+            <span class="inline-block mt-1 text-[11px] mono uppercase tracking-wider bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 rounded px-2 py-0.5">No Card Required</span>
+          </div>
+          <div class="text-right shrink-0">
+            <span class="text-zinc-500 text-sm">No Limits</span>
+            <div class="text-emerald-400 font-black text-xl glow-green">$0</div>
+          </div>
+        </div>
+        <p class="text-sm text-zinc-400 mb-3">Run Codex CLI locally with Ollama or LM Studio using the <code class="mono text-emerald-400">--oss</code> flag.</p>
+        <div class="bg-black/60 border border-border rounded-lg px-4 py-3 mb-4 flex items-center justify-between gap-3">
+          <code class="mono text-sm text-emerald-300">codex --oss</code>
+          <button onclick="copySnippet(this)" class="text-xs text-muted hover:text-zinc-200 mono transition shrink-0">Copy</button>
+        </div>
+        <div class="relative">
+          <div class="card-actions">
+            <a href="https://github.com/openai/codex" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-4 py-2.5 text-sm font-medium transition">View on GitHub <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a>
+          </div>
+          <div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted mono">🔒 Paste the post link above</span></div>
+        </div>
+      </div>
 
-<div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
-<div class="flex items-center justify-between gap-3">
-<div>
-<h3 class="font-bold">OpenRouter <span class="mono text-emerald-400 text-sm">:free models</span></h3>
-<p class="text-sm text-zinc-500 mt-1">Access dozens of open models at zero cost.</p>
-</div>
-<div class="relative shrink-0">
-<div class="card-actions"><a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-3 py-2 text-sm transition"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a></div>
-<div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted">🔒</span></div>
-</div>
-</div>
-</div>
+    </div>
+  </section>
 
-<div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
-<div class="flex items-center justify-between gap-3">
-<div>
-<h3 class="font-bold">Google AI Studio <span class="text-zinc-500 font-normal text-sm">Gemini API Free Tier</span></h3>
-<p class="text-sm text-zinc-500 mt-1">Free Gemini API access with generous rate limits.</p>
-</div>
-<div class="relative shrink-0">
-<div class="card-actions"><a href="https://aistudio.google.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-3 py-2 text-sm transition"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a></div>
-<div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted">🔒</span></div>
-</div>
-</div>
-</div>
+  <!-- Section 3 -->
+  <section>
+    <h2 class="text-xs mono uppercase tracking-[.18em] text-muted mb-5">Free API Tiers <span class="text-zinc-500">(No Card Required)</span></h2>
+    <div class="space-y-4" id="cards-api">
 
-<div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
-<div class="flex items-center justify-between gap-3">
-<div>
-<h3 class="font-bold">Cloudflare Workers AI <span class="text-zinc-500 font-normal text-sm">10,000 Neurons/day</span></h3>
-<p class="text-sm text-zinc-500 mt-1">Run inference at the edge with a generous free tier.</p>
-</div>
-<div class="relative shrink-0">
-<div class="card-actions"><a href="https://developers.cloudflare.com/workers-ai/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-3 py-2 text-sm transition"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a></div>
-<div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted">🔒</span></div>
-</div>
-</div>
-</div>
+      <div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h3 class="font-bold">OpenRouter <span class="mono text-emerald-400 text-sm">:free models</span></h3>
+            <p class="text-sm text-zinc-500 mt-1">Access dozens of open models at zero cost.</p>
+          </div>
+          <div class="relative shrink-0">
+            <div class="card-actions">
+              <a href="https://openrouter.ai/models?max_price=0" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-3 py-2 text-sm transition"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a>
+            </div>
+            <div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted">🔒</span></div>
+          </div>
+        </div>
+      </div>
 
-</div>
-</section>
+      <div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h3 class="font-bold">Google AI Studio <span class="text-zinc-500 font-normal text-sm">Gemini API Free Tier</span></h3>
+            <p class="text-sm text-zinc-500 mt-1">Free Gemini API access with generous rate limits.</p>
+          </div>
+          <div class="relative shrink-0">
+            <div class="card-actions">
+              <a href="https://aistudio.google.com" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-3 py-2 text-sm transition"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a>
+            </div>
+            <div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted">🔒</span></div>
+          </div>
+        </div>
+      </div>
 
-<!-- Footer -->
-<footer class="border-t border-border pt-8 text-center">
-<p class="text-xs text-muted max-w-lg mx-auto leading-relaxed">Availability depends on region, GitHub OSS eligibility, and account status. All buttons link directly to official provider pages.</p>
-</footer>
+      <div class="card-locked bg-surface border border-border rounded-xl p-5 relative overflow-hidden group" data-card>
+        <div class="flex items-center justify-between gap-3">
+          <div>
+            <h3 class="font-bold">Cloudflare Workers AI <span class="text-zinc-500 font-normal text-sm">10,000 Neurons/day</span></h3>
+            <p class="text-sm text-zinc-500 mt-1">Run inference at the edge with a generous free tier.</p>
+          </div>
+          <div class="relative shrink-0">
+            <div class="card-actions">
+              <a href="https://developers.cloudflare.com/workers-ai/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 bg-white/5 hover:bg-white/10 border border-border rounded-lg px-3 py-2 text-sm transition"><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-4.5-6H18m0 0v4.5m0-4.5l-7.5 7.5"/></svg></a>
+            </div>
+            <div class="lock-overlay absolute inset-0 items-center justify-center"><span class="text-xs text-muted">🔒</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-border pt-8 text-center">
+    <p class="text-xs text-muted max-w-lg mx-auto leading-relaxed">Availability depends on region, GitHub OSS eligibility, and account status. All buttons link directly to official provider pages.</p>
+  </footer>
+
 </main>
 
 <script>
-/* ---- Helpers ---- */
-function validateLink(url) {
-  try {
-    url = url.trim();
-    if (!/^https?:\/\//i.test(url)) url = 'https://' + url;
-    const u = new URL(url);
-    const host = u.hostname.toLowerCase().replace(/^www\./, '');
-    if (host !== 'x.com' && host !== 'twitter.com') return { ok: false, msg: 'That doesn\u2019t look like an X (Twitter) link.' };
-    const path = u.pathname.replace(/\/+$/, '');
-    const m = path.match(/^\/([^/]+)\/status\/(\d+)/i);
-    if (!m) return { ok: false, msg: 'Couldn\u2019t find a /status/ ID in that URL.' };
-    if (m[1].toLowerCase() !== REQUIRED_HANDLE.toLowerCase()) return { ok: false, msg: `That\u2019s not a post from @${REQUIRED_HANDLE}.` };
-    if (m[2] !== REQUIRED_STATUS_ID) return { ok: false, msg: 'That\u2019s a different post. Copy the link from the specific NYE drop post.' };
-    return { ok: true };
-  } catch {
-    return { ok: false, msg: 'Please paste a valid URL.' };
-  }
-}
-
-function markStepIcon(id, done) {
-  const el = document.getElementById(id);
-  if (done) {
-    el.innerHTML = '<svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>';
-    el.classList.remove('border-zinc-600','text-zinc-500');
-    el.classList.add('border-emerald-500','bg-emerald-500/10');
-  }
-}
-
-/* ---- Step 1: Link Gate ---- */
-function completeStep1() {
-  localStorage.setItem('nye2027_verified', '1');
-  document.getElementById('step1-action').classList.add('hidden');
-  document.getElementById('step1-done').classList.remove('hidden');
-  markStepIcon('step1-icon', true);
-  const s2 = document.getElementById('step2');
-  s2.classList.remove('opacity-40','pointer-events-none');
-  s2.classList.add('fade-in-up');
-}
-
-function tryValidateLink() {
-  const input = document.getElementById('link-input');
-  const err = document.getElementById('gate-error');
-  const result = validateLink(input.value);
-  if (result.ok) {
-    completeStep1();
-  } else {
-    err.textContent = result.msg;
-    err.classList.remove('hidden');
-    input.classList.add('!border-red-500/60');
-    setTimeout(() => input.classList.remove('!border-red-500/60'), 1500);
-  }
-}
-
-document.getElementById('link-input').addEventListener('keydown', e => { if (e.key === 'Enter') tryValidateLink(); });
-
-/* ---- Step 2: Follow + Cooldown ---- */
-function startFollowCooldown() {
-  if (localStorage.getItem('nye2027_unlocked') === '1') return;
-  document.getElementById('step2-action').classList.add('hidden');
-  document.getElementById('step2-timer').classList.remove('hidden');
-  let t = 10;
-  const cd = document.getElementById('countdown');
-  const iv = setInterval(() => {
-    t--;
-    cd.textContent = t;
-    if (t <= 0) {
-      clearInterval(iv);
-      completeStep2();
+  /* ---- Helpers ---- */
+  function validateLink(url) {
+    try {
+      url = url.trim();
+      if (!/^https?:\/\//i.test(url)) url = 'https://' + url;
+      const u = new URL(url);
+      const host = u.hostname.toLowerCase().replace(/^www\./, '');
+      if (host !== 'x.com' && host !== 'twitter.com') return { ok: false, msg: 'That doesn\u2019t look like an X (Twitter) link.' };
+      const path = u.pathname.replace(/\/+$/, '');
+      const m = path.match(/^\/([^/]+)\/status\/(\d+)/i);
+      if (!m) return { ok: false, msg: 'Couldn\u2019t find a /status/ ID in that URL.' };
+      if (m[1].toLowerCase() !== REQUIRED_HANDLE.toLowerCase()) return { ok: false, msg: `That\u2019s not a post from @${REQUIRED_HANDLE}.` };
+      if (m[2] !== REQUIRED_STATUS_ID) return { ok: false, msg: 'That\u2019s a different post. Copy the link from the specific NYE drop post.' };
+      return { ok: true };
+    } catch {
+      return { ok: false, msg: 'Please paste a valid URL.' };
     }
-  }, 1000);
-}
+  }
 
-function completeStep2() {
-  localStorage.setItem('nye2027_unlocked', '1');
-  document.getElementById('step2-timer').classList.add('hidden');
-  document.getElementById('step2-action').classList.add('hidden');
-  document.getElementById('step2-done').classList.remove('hidden');
-  markStepIcon('step2-icon', true);
-  document.querySelectorAll('[data-card]').forEach(c => {
-    c.classList.remove('card-locked');
-    c.classList.add('unlock-anim');
+  function markStepIcon(id, done) {
+    const el = document.getElementById(id);
+    if (done) {
+      el.innerHTML = '<svg class="w-4 h-4 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/></svg>';
+      el.classList.remove('border-zinc-600','text-zinc-500');
+      el.classList.add('border-emerald-500','bg-emerald-500/10');
+    }
+  }
+
+  /* ---- Step 1: Link Gate ---- */
+  function completeStep1() {
+    localStorage.setItem('nye2027_verified', '1');
+    document.getElementById('step1-action').classList.add('hidden');
+    document.getElementById('step1-done').classList.remove('hidden');
+    markStepIcon('step1-icon', true);
+    const s2 = document.getElementById('step2');
+    s2.classList.remove('opacity-40','pointer-events-none');
+    s2.classList.add('fade-in-up');
+  }
+
+  function tryValidateLink() {
+    const input = document.getElementById('link-input');
+    const err = document.getElementById('gate-error');
+    const result = validateLink(input.value);
+    if (result.ok) {
+      completeStep1();
+    } else {
+      err.textContent = result.msg;
+      err.classList.remove('hidden');
+      input.classList.add('!border-red-500/60');
+      setTimeout(() => input.classList.remove('!border-red-500/60'), 1500);
+    }
+  }
+
+  document.getElementById('link-input').addEventListener('keydown', e => {
+    if (e.key === 'Enter') tryValidateLink();
   });
-}
 
-/* ---- Restore from localStorage ---- */
-if (localStorage.getItem('nye2027_verified') === '1') completeStep1();
-if (localStorage.getItem('nye2027_unlocked') === '1') { completeStep1(); completeStep2(); }
+  /* ---- Step 2: Follow + Cooldown ---- */
+  function startFollowCooldown() {
+    if (localStorage.getItem('nye2027_unlocked') === '1') return;
+    document.getElementById('step2-action').classList.add('hidden');
+    document.getElementById('step2-timer').classList.remove('hidden');
+    let t = 10;
+    const cd = document.getElementById('countdown');
+    const iv = setInterval(() => {
+      t--;
+      cd.textContent = t;
+      if (t <= 0) {
+        clearInterval(iv);
+        completeStep2();
+      }
+    }, 1000);
+  }
 
-function copySnippet(btn) {
-  const code = btn.previousElementSibling?.textContent || 'codex --oss';
-  navigator.clipboard.writeText(code).then(() => {
-    btn.textContent = 'Copied!';
-    setTimeout(() => btn.textContent = 'Copy', 1500);
-  });
-}
+  function completeStep2() {
+    localStorage.setItem('nye2027_unlocked', '1');
+    document.getElementById('step2-timer').classList.add('hidden');
+    document.getElementById('step2-action').classList.add('hidden');
+    document.getElementById('step2-done').classList.remove('hidden');
+    markStepIcon('step2-icon', true);
+    document.querySelectorAll('[data-card]').forEach(c => {
+      c.classList.remove('card-locked');
+      c.classList.add('unlock-anim');
+    });
+  }
+
+  /* ---- Restore from localStorage ---- */
+  if (localStorage.getItem('nye2027_verified') === '1') completeStep1();
+  if (localStorage.getItem('nye2027_unlocked') === '1') { completeStep1(); completeStep2(); }
+
+  function copySnippet(btn) {
+    const code = btn.previousElementSibling?.textContent || 'codex --oss';
+    navigator.clipboard.writeText(code).then(() => {
+      btn.textContent = 'Copied!';
+      setTimeout(() => btn.textContent = 'Copy', 1500);
+    });
+  }
 </script>
+
 </body>
 </html>
